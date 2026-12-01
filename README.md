@@ -36,9 +36,11 @@ The framework requires the following software:
 ## Installation  
 
 1. Install MATLAB from the link provided above.
-2. Install FIJI/ImageJ 1.54d from the link provided above.
-3. Configure FIJI to work with MATLAB by adding it to the MATLAB path. Eg. If FIJI was installed on the Desktop, then add the following to the MATLAB path: C:\Users\RS\Desktop\fiji-win64\Fiji.app\scripts
-
+2. Download the latest version of [Fiji] and extract the ZIP file to the project folder.
+3. The framework works best with ImageJ 1.54d. Download ij-1.54d.jar from [Fiji 1.54d]. Navigate to Fiji.app/jars/, remove the existing ij-1.54x.jar (or ij-1.55x.jar), and replace it with ij-1.54d.jar. If prompted to update ImageJ on launch, select Never or close the updater to retain version 1.54d. 
+4. Configure FIJI to work with MATLAB by adding it to the MATLAB path. Eg. If FIJI was installed on the Desktop, then add the following to the MATLAB path: C:\Users\RS\Desktop\fiji-win64\Fiji.app\scripts
+5. Enable MATLAB integration in Fiji: Go to Help → Update → Manage update sites, check ImageJ-MATLAB, click Close, and then Apply changes. Restart Fiji.
+6. To configure the TrackMate plugin, copy the two files from the Support Files folder to C:\Users\<username>\.trackmate\. Replace the existing files, if any.
 
 ## License
 MIT License
@@ -68,5 +70,6 @@ SOFTWARE.
 
    [MATLAB R2022b]: <https://www.mathworks.com/products/matlab.html>
    [Fiji]: <https://imagej.net/software/fiji/>
+   [Fiji 1.54d]: <https://mvnrepository.com/artifact/net.imagej/ij/1.54d>
    [OCT Explorer 3.8.0]: <https://iibi.uiowa.edu/oct-reference>
    [SELAB]: <https://selab.berkeley.edu/>
